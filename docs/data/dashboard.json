@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:46Z",
+ "generated": "2026-11-29T15:46Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -565,12 +565,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 10 (Extreme Fear)"
+   "detail": "latest 11 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
-   "status": "ok",
-   "detail": "172 days stored"
+   "status": "failed",
+   "detail": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "markets strand",
@@ -579,13 +579,8 @@
   },
   {
    "source": "Google Trends",
-   "status": "ok",
-   "detail": "refreshed 9 items this run (rotating)"
-  },
-  {
-   "source": "Google Trends",
    "status": "failed",
-   "detail": "keycap-keychain: empty"
+   "detail": "keycap-keychain: The request failed: Google returned a response with code 429"
   },
   {
    "source": "Wikipedia pageviews",
