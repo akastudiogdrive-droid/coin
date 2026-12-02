@@ -590,3 +590,11 @@ Google Trends,ok,refreshed 9 items this run (rotating),2026-11-30
 Google Trends,failed,keycap-keychain: empty,2026-11-30
 Wikipedia pageviews,ok,4 trends,2026-11-30
 eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-11-30
+prices (Yahoo Finance),ok,25/25 assets,2026-12-02
+crypto fear & greed (alternative.me),ok,latest 12 (Extreme Fear),2026-12-02
+"weather, London (Open-Meteo)",failed,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)",2026-12-02
+markets strand,failed,Invalid value 'True' for dtype 'float64',2026-12-02
+Google Trends,failed,keycap-keychain: empty; magnetic-slider: The request failed: Google returned a response with code 429,2026-12-02
+Wikipedia pageviews,ok,4 trends,2026-12-02
+eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-02
+weather trigger,failed,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)",2026-12-02

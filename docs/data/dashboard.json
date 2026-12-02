@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:37Z",
+ "generated": "2026-12-02T03:18Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -423,7 +423,7 @@
       "name": "Stick-on jewellery",
       "stage": "emerging",
       "momentum": 2.604,
-      "wiki_momentum": 0.059,
+      "wiki_momentum": 0.087,
       "items": [
        {
         "id": "face-gems",
@@ -618,7 +618,7 @@
       "name": "Fidget gadgets",
       "stage": "rising",
       "momentum": 2.149,
-      "wiki_momentum": -0.164,
+      "wiki_momentum": -0.15,
       "items": [
        {
         "id": "magnetic-slider",
@@ -721,7 +721,7 @@
       "name": "Personal heating",
       "stage": "rising",
       "momentum": 11.802,
-      "wiki_momentum": 0.728,
+      "wiki_momentum": 0.653,
       "items": [
        {
         "id": "rechargeable-hand-warmer",
@@ -806,7 +806,7 @@
       "name": "Stargazing kit",
       "stage": "rising",
       "momentum": 7.672,
-      "wiki_momentum": -0.053,
+      "wiki_momentum": -0.044,
       "items": [
        {
         "id": "red-torch",
@@ -1602,7 +1602,7 @@
     "sell_start": "2026-11-13",
     "buy_by": "2026-10-16",
     "status": "selling window",
-    "days_away": 11,
+    "days_away": 9,
     "bucket": "now"
    },
    {
@@ -1617,7 +1617,7 @@
     "sell_start": "2026-11-23",
     "buy_by": "2026-10-26",
     "status": "selling window",
-    "days_away": 14,
+    "days_away": 12,
     "bucket": "now"
    },
    {
@@ -1633,7 +1633,7 @@
     "sell_start": "2027-01-16",
     "buy_by": "2026-12-19",
     "status": "buy now",
-    "days_away": 68,
+    "days_away": 66,
     "bucket": "now"
    },
    {
@@ -1649,7 +1649,7 @@
     "sell_start": "2027-02-11",
     "buy_by": "2027-01-14",
     "status": "planning",
-    "days_away": 94,
+    "days_away": 92,
     "bucket": "calendar"
    },
    {
@@ -1665,7 +1665,7 @@
     "sell_start": "2027-05-12",
     "buy_by": "2027-04-14",
     "status": "planning",
-    "days_away": 205,
+    "days_away": 203,
     "bucket": "calendar"
    },
    {
@@ -1680,7 +1680,7 @@
     "sell_start": "2027-06-18",
     "buy_by": "2027-05-21",
     "status": "planning",
-    "days_away": 245,
+    "days_away": 243,
     "bucket": "calendar"
    },
    {
@@ -1696,23 +1696,13 @@
     "sell_start": "2028-04-10",
     "buy_by": "2028-03-13",
     "status": "planning",
-    "days_away": 557,
+    "days_away": 555,
     "bucket": "planning"
    }
   ],
-  "weather_triggers": [
-   {
-    "id": "first-cold-snap",
-    "name": "First cold snap (London min below 3\u00b0C in forecast)",
-    "items": [
-     "rechargeable-hand-warmer"
-    ],
-    "triggered": false,
-    "first_date": null
-   }
-  ],
+  "weather_triggers": [],
   "graded": 0,
-  "issued": 1,
+  "issued": 0,
   "scoreboard": {
    "open": 9,
    "graded": 0,
@@ -1873,12 +1863,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 19 (Extreme Fear)"
+   "detail": "latest 12 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
-   "status": "ok",
-   "detail": "174 days stored"
+   "status": "failed",
+   "detail": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "markets strand",
@@ -1887,13 +1877,8 @@
   },
   {
    "source": "Google Trends",
-   "status": "ok",
-   "detail": "refreshed 9 items this run (rotating)"
-  },
-  {
-   "source": "Google Trends",
    "status": "failed",
-   "detail": "keycap-keychain: empty"
+   "detail": "keycap-keychain: empty; magnetic-slider: The request failed: Google returned a response with code 429"
   },
   {
    "source": "Wikipedia pageviews",
@@ -1904,6 +1889,11 @@
    "source": "eBay listings",
    "status": "not set up",
    "detail": "add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable"
+  },
+  {
+   "source": "weather trigger",
+   "status": "failed",
+   "detail": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
   }
  ]
 }
