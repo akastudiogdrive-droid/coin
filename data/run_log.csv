@@ -613,3 +613,12 @@ markets strand,failed,Invalid value 'True' for dtype 'float64',2026-12-04
 Google Trends,failed,keycap-keychain: The request failed: Google returned a response with code 429,2026-12-04
 Wikipedia pageviews,ok,4 trends,2026-12-04
 eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-04
+prices (Yahoo Finance),ok,25/25 assets,2026-12-05
+crypto fear & greed (alternative.me),ok,latest 9 (Extreme Fear),2026-12-05
+"weather, London (Open-Meteo)",ok,179 days stored,2026-12-05
+markets strand,failed,Invalid value 'True' for dtype 'float64',2026-12-05
+Google Trends,ok,refreshed 9 items this run (rotating),2026-12-05
+Google Trends,failed,keycap-keychain: empty,2026-12-05
+Wikipedia pageviews,ok,4 trends,2026-12-05
+eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-05
+opportunities strand,failed,Invalid value 'False' for dtype 'float64',2026-12-05
