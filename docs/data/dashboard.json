@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:52Z",
+ "generated": "2026-12-07T20:00Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -581,12 +581,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 8 (Extreme Fear)"
+   "detail": "latest 6 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "180 days stored"
+   "detail": "181 days stored"
   },
   {
    "source": "markets strand",
@@ -595,13 +595,8 @@
   },
   {
    "source": "Google Trends",
-   "status": "ok",
-   "detail": "refreshed 3 items this run (rotating)"
-  },
-  {
-   "source": "Google Trends",
    "status": "failed",
-   "detail": "keycap-keychain: empty"
+   "detail": "keycap-keychain: The request failed: Google returned a response with code 429"
   },
   {
    "source": "Wikipedia pageviews",
