@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:56Z",
+ "generated": "2026-12-09T21:30Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -581,12 +581,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 7 (Extreme Fear)"
+   "detail": "latest 5 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "182 days stored"
+   "detail": "183 days stored"
   },
   {
    "source": "markets strand",
@@ -596,7 +596,7 @@
   {
    "source": "Google Trends",
    "status": "ok",
-   "detail": "refreshed 10 items this run (rotating)"
+   "detail": "refreshed 3 items this run (rotating)"
   },
   {
    "source": "Wikipedia pageviews",
