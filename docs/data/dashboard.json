@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:19Z",
+ "generated": "2026-12-11T23:49Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -586,7 +586,7 @@
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "184 days stored"
+   "detail": "185 days stored"
   },
   {
    "source": "markets strand",
@@ -596,7 +596,7 @@
   {
    "source": "Google Trends",
    "status": "ok",
-   "detail": "refreshed 9 items this run (rotating)"
+   "detail": "refreshed 3 items this run (rotating)"
   },
   {
    "source": "Google Trends",
@@ -612,11 +612,6 @@
    "source": "eBay listings",
    "status": "not set up",
    "detail": "add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable"
-  },
-  {
-   "source": "weather trigger",
-   "status": "failed",
-   "detail": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "opportunities strand",
