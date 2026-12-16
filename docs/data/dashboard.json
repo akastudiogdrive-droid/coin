@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:32Z",
+ "generated": "2026-12-16T17:28Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -592,11 +592,6 @@
    "source": "markets strand",
    "status": "failed",
    "detail": "Invalid value 'True' for dtype 'float64'"
-  },
-  {
-   "source": "Google Trends",
-   "status": "ok",
-   "detail": "refreshed 3 items this run (rotating)"
   },
   {
    "source": "Google Trends",
