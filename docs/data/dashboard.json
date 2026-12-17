@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:28Z",
+ "generated": "2026-12-17T13:37Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -581,12 +581,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 6 (Extreme Fear)"
+   "detail": "latest 8 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "190 days stored"
+   "detail": "191 days stored"
   },
   {
    "source": "markets strand",
@@ -595,8 +595,13 @@
   },
   {
    "source": "Google Trends",
+   "status": "ok",
+   "detail": "refreshed 4 items this run (rotating)"
+  },
+  {
+   "source": "Google Trends",
    "status": "failed",
-   "detail": "keycap-keychain: empty"
+   "detail": "keycap-keychain: empty; beaded-phone-charm: The request failed: Google returned a response with code 429"
   },
   {
    "source": "Wikipedia pageviews",
@@ -607,11 +612,6 @@
    "source": "eBay listings",
    "status": "not set up",
    "detail": "add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable"
-  },
-  {
-   "source": "weather trigger",
-   "status": "failed",
-   "detail": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "opportunities strand",
