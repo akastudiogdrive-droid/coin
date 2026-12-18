@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:37Z",
+ "generated": "2026-12-18T13:10Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -581,12 +581,12 @@
   {
    "source": "crypto fear & greed (alternative.me)",
    "status": "ok",
-   "detail": "latest 8 (Extreme Fear)"
+   "detail": "latest 10 (Extreme Fear)"
   },
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "191 days stored"
+   "detail": "192 days stored"
   },
   {
    "source": "markets strand",
@@ -596,12 +596,12 @@
   {
    "source": "Google Trends",
    "status": "ok",
-   "detail": "refreshed 4 items this run (rotating)"
+   "detail": "refreshed 8 items this run (rotating)"
   },
   {
    "source": "Google Trends",
    "status": "failed",
-   "detail": "keycap-keychain: empty; beaded-phone-charm: The request failed: Google returned a response with code 429"
+   "detail": "keycap-keychain: empty"
   },
   {
    "source": "Wikipedia pageviews",
@@ -616,7 +616,7 @@
   {
    "source": "opportunities strand",
    "status": "failed",
-   "detail": "Invalid value 'False' for dtype 'float64'"
+   "detail": "Invalid value 'True' for dtype 'float64'"
   }
  ]
 }

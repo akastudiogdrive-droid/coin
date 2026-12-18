@@ -733,3 +733,12 @@ Google Trends,failed,keycap-keychain: empty; beaded-phone-charm: The request fai
 Wikipedia pageviews,ok,4 trends,2026-12-17
 eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-17
 opportunities strand,failed,Invalid value 'False' for dtype 'float64',2026-12-17
+prices (Yahoo Finance),ok,25/25 assets,2026-12-18
+crypto fear & greed (alternative.me),ok,latest 10 (Extreme Fear),2026-12-18
+"weather, London (Open-Meteo)",ok,192 days stored,2026-12-18
+markets strand,failed,Invalid value 'True' for dtype 'float64',2026-12-18
+Google Trends,ok,refreshed 8 items this run (rotating),2026-12-18
+Google Trends,failed,keycap-keychain: empty,2026-12-18
+Wikipedia pageviews,ok,4 trends,2026-12-18
+eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-18
+opportunities strand,failed,Invalid value 'True' for dtype 'float64',2026-12-18
