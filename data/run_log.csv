@@ -762,3 +762,13 @@ Wikipedia pageviews,ok,4 trends,2026-12-20
 eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-20
 weather trigger,failed,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)",2026-12-20
 opportunities strand,failed,Invalid value 'False' for dtype 'float64',2026-12-20
+prices (Yahoo Finance),ok,25/25 assets,2026-12-21
+crypto fear & greed (alternative.me),ok,latest 14 (Extreme Fear),2026-12-21
+"weather, London (Open-Meteo)",ok,195 days stored,2026-12-21
+markets strand,failed,Invalid value 'True' for dtype 'float64',2026-12-21
+Google Trends,ok,refreshed 4 items this run (rotating),2026-12-21
+Google Trends,failed,keycap-keychain: empty,2026-12-21
+Wikipedia pageviews,ok,4 trends,2026-12-21
+eBay listings,not set up,add EBAY_CLIENT_ID / EBAY_CLIENT_SECRET secrets to enable,2026-12-21
+weather trigger,failed,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)",2026-12-21
+opportunities strand,failed,Invalid value 'False' for dtype 'float64',2026-12-21
