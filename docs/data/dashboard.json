@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:10Z",
+ "generated": "2026-12-26T13:36Z",
  "markets": {
   "assets": [],
   "fear_greed": null,
@@ -586,7 +586,7 @@
   {
    "source": "weather, London (Open-Meteo)",
    "status": "ok",
-   "detail": "199 days stored"
+   "detail": "200 days stored"
   },
   {
    "source": "markets strand",
@@ -596,7 +596,7 @@
   {
    "source": "Google Trends",
    "status": "ok",
-   "detail": "refreshed 4 items this run (rotating)"
+   "detail": "refreshed 8 items this run (rotating)"
   },
   {
    "source": "Google Trends",
